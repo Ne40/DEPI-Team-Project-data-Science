@@ -1,0 +1,94 @@
+column,decision
+collision_index,Retain: metadata
+collision_year,Retain: metadata
+collision_ref_no,Drop: redundant or unnecessary feature
+vehicle_reference,Drop: unnecessary vehicle/casualty information
+casualty_reference,Drop: unnecessary vehicle/casualty information
+casualty_casualty_class,Drop: unnecessary vehicle/casualty information
+casualty_sex_of_casualty,Drop: unnecessary vehicle/casualty information
+casualty_age_of_casualty,Drop: unnecessary vehicle/casualty information
+casualty_age_band_of_casualty,Drop: unnecessary vehicle/casualty information
+casualty_casualty_severity,Retain: casualty severity
+casualty_pedestrian_location,Drop: unnecessary vehicle/casualty information
+casualty_pedestrian_movement,Drop: unnecessary vehicle/casualty information
+casualty_car_passenger,Drop: unnecessary vehicle/casualty information
+casualty_bus_or_coach_passenger,Drop: unnecessary vehicle/casualty information
+casualty_pedestrian_road_maintenance_worker,Drop: unnecessary vehicle/casualty information
+casualty_casualty_type,Drop: unnecessary vehicle/casualty information
+casualty_casualty_imd_decile,Drop: unnecessary vehicle/casualty information
+casualty_lsoa_of_casualty,Drop: unnecessary vehicle/casualty information
+casualty_enhanced_casualty_severity,Drop: unnecessary vehicle/casualty information
+casualty_casualty_injury_based,Drop: unnecessary vehicle/casualty information
+casualty_casualty_adjusted_severity_serious,Drop: unnecessary vehicle/casualty information
+casualty_casualty_adjusted_severity_slight,Drop: unnecessary vehicle/casualty information
+casualty_casualty_distance_banding,Drop: unnecessary vehicle/casualty information
+casualty_escooter_flag,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_type,Drop: unnecessary vehicle/casualty information
+vehicle_towing_and_articulation,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_manoeuvre_historic,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_manoeuvre,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_direction_from,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_direction_to,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_location_restricted_lane_historic,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_location_restricted_lane,Drop: unnecessary vehicle/casualty information
+vehicle_junction_location,Drop: unnecessary vehicle/casualty information
+vehicle_skidding_and_overturning,Drop: unnecessary vehicle/casualty information
+vehicle_hit_object_in_carriageway,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_leaving_carriageway,Drop: unnecessary vehicle/casualty information
+vehicle_hit_object_off_carriageway,Drop: unnecessary vehicle/casualty information
+vehicle_first_point_of_impact,Drop: unnecessary vehicle/casualty information
+vehicle_vehicle_left_hand_drive,Drop: unnecessary vehicle/casualty information
+vehicle_journey_purpose_of_driver_historic,Drop: unnecessary vehicle/casualty information
+vehicle_journey_purpose_of_driver,Drop: unnecessary vehicle/casualty information
+vehicle_sex_of_driver,Drop: unnecessary vehicle/casualty information
+vehicle_age_of_driver,Drop: unnecessary vehicle/casualty information
+vehicle_age_band_of_driver,Drop: unnecessary vehicle/casualty information
+vehicle_engine_capacity_cc,Drop: unnecessary vehicle/casualty information
+vehicle_propulsion_code,Drop: unnecessary vehicle/casualty information
+vehicle_age_of_vehicle,Drop: unnecessary vehicle/casualty information
+vehicle_generic_make_model,Drop: unnecessary vehicle/casualty information
+vehicle_driver_imd_decile,Drop: unnecessary vehicle/casualty information
+vehicle_lsoa_of_driver,Drop: unnecessary vehicle/casualty information
+vehicle_escooter_flag,Drop: unnecessary vehicle/casualty information
+vehicle_driver_distance_banding,Drop: unnecessary vehicle/casualty information
+collision_location_easting_osgr,Drop: redundant or unnecessary feature
+collision_location_northing_osgr,Drop: redundant or unnecessary feature
+collision_longitude,Retain: external factor
+collision_latitude,Retain: external factor
+collision_police_force,Drop: redundant or unnecessary feature
+collision_collision_severity,Drop: post-event information
+collision_number_of_vehicles,Drop: post-event information
+collision_number_of_casualties,Drop: post-event information
+collision_date,Retain: external factor
+collision_day_of_week,Retain: external factor
+collision_time,Retain: external factor
+collision_local_authority_district,Drop: redundant or unnecessary feature
+collision_local_authority_ons_district,Drop: redundant or unnecessary feature
+collision_local_authority_highway,Drop: redundant or unnecessary feature
+collision_local_authority_highway_current,Drop: redundant or unnecessary feature
+collision_first_road_class,Retain: external factor
+collision_first_road_number,Retain: metadata
+collision_road_type,Retain: external factor
+collision_speed_limit,Retain: external factor
+collision_junction_detail_historic,Drop: historical coding scheme
+collision_junction_detail,Retain: external factor
+collision_junction_control,Retain: external factor
+collision_second_road_class,Drop: redundant or unnecessary feature
+collision_second_road_number,Drop: redundant or unnecessary feature
+collision_pedestrian_crossing_human_control_historic,Drop: historical coding scheme
+collision_pedestrian_crossing_physical_facilities_historic,Drop: historical coding scheme
+collision_pedestrian_crossing,Retain: external factor
+collision_light_conditions,Retain: external factor
+collision_weather_conditions,Retain: external factor
+collision_road_surface_conditions,Retain: external factor
+collision_special_conditions_at_site,Drop: uncertain feature availability
+collision_carriageway_hazards_historic,Drop: historical coding scheme
+collision_carriageway_hazards,Drop: uncertain feature availability
+collision_urban_or_rural_area,Retain: external factor
+collision_did_police_officer_attend_scene_of_accident,Drop: post-event information
+collision_trunk_road_flag,Retain: external factor
+collision_lsoa_of_accident_location,Drop: redundant or unnecessary feature
+collision_enhanced_severity_collision,Drop: post-event information
+collision_collision_injury_based,Drop: post-event information
+collision_collision_adjusted_severity_serious,Drop: post-event information
+collision_collision_adjusted_severity_slight,Drop: post-event information
