@@ -1,0 +1,38 @@
+{
+  "target": "casualty_casualty_severity",
+  "features": [
+    "speed_limit",
+    "longitude",
+    "latitude",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "weather_conditions",
+    "road_surface_conditions",
+    "light_conditions",
+    "road_type",
+    "first_road_class",
+    "junction_detail",
+    "junction_control",
+    "urban_or_rural_area",
+    "pedestrian_crossing",
+    "trunk_road_flag",
+    "day_of_week",
+    "is_weekend"
+  ],
+  "classes": [
+    1,
+    2,
+    3
+  ],
+  "labels": [
+    "Fatal",
+    "Serious",
+    "Slight"
+  ],
+  "model": "Random Forest",
+  "balanced_sample": true,
+  "input_requires_feature_engineering": true,
+  "random_state": 42
+}
