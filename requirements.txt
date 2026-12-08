@@ -7,3 +7,6 @@ jupyter
 notebook
 ipykernel
 openpyxl
+dash
+dash-bootstrap-components
+plotly

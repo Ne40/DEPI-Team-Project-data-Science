@@ -1,22 +1,116 @@
+# ==========================================
 # Virtual Environments
+# ==========================================
 .venv/
 .venv-*/
 venv/
 env/
+ENV/
 
+# ==========================================
 # Python Cache
+# ==========================================
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# ==========================================
 # Jupyter
+# ==========================================
 .ipynb_checkpoints/
 
-# Environment Variables
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
 .env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
 
+# ==========================================
 # IDE
+# ==========================================
 .vscode/
 .idea/
 
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Temporary Files & Logs
+# ==========================================
+*.tmp
+*.temp
+*.log
+*.bak
+.cache/
+tmp/
+temp/
+# Large Traffic Datasets
+/data/Data+/dft_traffic_counts_aadf.csv
+/data/Data+/dft_traffic_counts_raw_counts.csv
+
+# ==========================================
 # Large Raw Datasets
+# ==========================================
 data/dft-*.csv
+
+# ==========================================
+# Generated Integration Outputs
+# ==========================================
+data/Data+/integration_output/
+
+# ==========================================
+# Old Project Files
+# ==========================================
+old/
+
+# ==========================================
+# Training Temporary Files
+# ==========================================
+catboost_info/
+mlruns/
+wandb/
+
+# ==========================================
+# Python Build Files
+# ==========================================
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# Keep Dashboard Files
+# ==========================================
+!/app/
+!/app/**
+
+# ==========================================
+# Keep Exported Dashboard Model
+# ==========================================
+!/model/
+!/model/ui_bundle/
+!/model/ui_bundle/**
+
+# ==========================================
+# Keep Notebooks
+# ==========================================
+!/notebooks/
+!/notebooks/*.ipynb
+
+# ==========================================
+# Keep Project Configuration
+# ==========================================
+!requirements.txt
+!requirements-deploy.txt
+!README.md
+!Dockerfile
+!.dockerignore

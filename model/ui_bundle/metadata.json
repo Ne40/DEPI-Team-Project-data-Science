@@ -1,0 +1,40 @@
+{
+    "model_name": "CatBoost depth=6",
+    "features": [
+        "latitude",
+        "longitude",
+        "link_length_m",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos",
+        "is_weekend",
+        "road_class_m",
+        "road_class_a",
+        "road_class_b",
+        "prior_link_events",
+        "prior_road_events",
+        "history_years"
+    ],
+    "thresholds": {
+        "weighted_F1": 0.8868313056744083,
+        "validation_budget_1%": 0.5720211564635865,
+        "validation_budget_5%": 0.32391978512503655,
+        "validation_budget_10%": 0.2192009076860023
+    },
+    "test_year": 2025,
+    "history_frozen_after": 2023,
+    "packages": {
+        "numpy": "2.4.6",
+        "pandas": "3.1.1",
+        "scikit-learn": "1.9.1",
+        "catboost": "1.2.10",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "joblib": "1.6.0",
+        "pyarrow": "26.0.1"
+    },
+    "status": "Experimental only; candidate negatives are unverified."
+}
