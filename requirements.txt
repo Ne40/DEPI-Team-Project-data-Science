@@ -1,12 +1,38 @@
-pandas
+# Core Data Science
 numpy
+pandas
+scipy
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+joblib
+
+# Geospatial Analysis
+geopandas
+shapely
+pyproj
+pyogrio
+
+# Data Storage and Processing
+pyarrow
+
+# Data Visualization
 matplotlib
 seaborn
-scikit-learn
-jupyter
-notebook
-ipykernel
-openpyxl
+plotly
+
+# Dashboard
 dash
 dash-bootstrap-components
-plotly
+gunicorn
+
+# API and Utilities
+requests
+tqdm
+
+# Jupyter Environment
+jupyter
+ipykernel
